@@ -1,0 +1,31 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: resume-screening-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: resume_pass
+      MYSQL_DATABASE: resume_screening
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-presume_pass"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  # Optional: self-hosted translation for non-English resumes.
+  # Start with:  docker compose --profile translate up -d
+  # Then run the backend with LIBRETRANSLATE_URL=http://localhost:5000
+  libretranslate:
+    image: libretranslate/libretranslate:latest
+    profiles: ["translate"]
+    ports:
+      - "5000:5000"
+    environment:
+      LT_LOAD_ONLY: "en,es,fr,de,hi,pt,it"
+
+volumes:
+  mysql_data:

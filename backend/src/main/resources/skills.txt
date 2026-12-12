@@ -1,0 +1,133 @@
+Adobe XD
+Agile
+AI
+AI Ethics
+Algorithms
+Angular
+Ansible
+AWS
+Azure
+Bash Scripting
+Big Data
+Branding
+Business Intelligence
+C++
+CI/CD
+Cisco
+Cloud Computing
+Cloud Networking
+Cloud Security
+Computer Vision
+Content Writing
+Copywriting
+CSS
+Cybersecurity
+Data Analysis
+Data Structures
+Data Visualization
+Deep Learning
+DevOps
+Digital Marketing
+Django
+Docker
+Encryption
+Ethical Hacking
+Excel
+Express
+FastAPI
+Figma
+Firewall
+Flask
+GCP
+Generative Models
+Git
+GitHub
+Go
+Google Ads
+Graphic Design
+GraphQL
+Hadoop
+Hibernate
+HTML
+Illustrator
+InDesign
+IT Security
+Java
+JavaScript
+Jenkins
+Jira
+JUnit
+Kafka
+Keras
+Kotlin
+Kubernetes
+Linux
+Machine Learning
+Maven
+Microservices
+MongoDB
+MySQL
+Network Security
+Networking
+Neural Networks
+Next.js
+NLP
+Node.js
+NumPy
+OOP
+Pandas
+Penetration Testing
+Photoshop
+PostgreSQL
+Postman
+Power BI
+Power Query
+Prototyping
+Python
+PyTorch
+RabbitMQ
+React
+Redis
+Redux
+Reinforcement Learning
+REST APIs
+Scikit-learn
+Scrum
+Security
+Selenium
+SEO
+Sketch
+Social Media Management
+Spark
+Spring Boot
+SQL
+Statistics
+Tableau
+Tailwind
+TensorFlow
+Terraform
+TypeScript
+UI/UX
+UI/UX Design
+Usability Testing
+User Research
+VPN
+Vue
+Windows Server
+Wireframing
+Android
+Spring Security
+Spring Data JPA
+Swift
+PHP
+C#
+.NET
+Machine Learning Ops
+OpenCV
+LangChain
+Power Automate
+Firebase
+Oracle
+SQLite
+Bootstrap
+Vite
