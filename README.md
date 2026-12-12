@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # AI-Assisted Resume Screening
 
 A resume screening project that processes PDF and DOCX resumes in multiple languages, extracts CGPA automatically and classifies candidates. It began as a Python machine learning prototype and was later extended into a web application.
